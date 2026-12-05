@@ -25,6 +25,7 @@ Receita clássica de bolo de chocolate fofo, rápido e feito numa só tigela.
 4. Verte a massa na forma preparada.
 5. Leva ao forno durante cerca de **35 minutos**, ou até um palito espetado no centro sair limpo.
 6. Deixa arrefecer 10 minutos antes de desenformar.
+7. Colocar uma cereja em cima.
 
 ## Notas
 
