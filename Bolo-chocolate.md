@@ -30,3 +30,4 @@ Receita clássica de bolo de chocolate fofo, rápido e feito numa só tigela.
 ## Notas
 
 - Podes acrescentar uma cobertura simples derretendo **100 g de chocolate de culinária** com **100 ml de natas** em lume brando.
+Dica: peneira a farinha para obter um bolo mais leve.
