@@ -1,6 +1,6 @@
 # Livro de Receitas
 
-Coleção pessoal de receitas simples e rápidas organizadas em Markdown.
+Coleção nada pessoal de receitas simples e rápidas organizadas em Markdown.
 
 ## Receitas disponíveis
 
